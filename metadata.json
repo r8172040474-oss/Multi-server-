@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Server Host",
+  "description": "Turn your Android phone into an always-on server host for Minecraft, Palworld, Terraria, FTP/NAS storage, HTTP/REST APIs, and Node/Python runtimes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
